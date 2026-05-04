@@ -1,0 +1,37 @@
+name: flutter_food_log_app
+description: "A new Flutter project."
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.2.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  font_awesome_flutter: ^11.0.0
+  google_fonts: ^8.0.2
+  intl: ^0.20.2
+  supabase_flutter: ^2.12.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  icons_launcher: ^3.0.3 # ประกาศ Library ตรงนี้ครั้งเดียวพอครับ
+
+# การตั้งค่า Icon ย้ายมาไว้ข้างนอกสุด (ระดับเดียวกับ name, dependencies)
+icons_launcher:
+  image_path: "assets/icon/icon.png"
+  platforms:
+    android:
+      enable: true
+    ios:
+      enable: true
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
+    - assets/icon/
